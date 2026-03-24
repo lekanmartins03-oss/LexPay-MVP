@@ -62,7 +62,7 @@ export default function TransactionItem({ type, amount, currency, status, date, 
   return (
     <View style={styles.container}>
       <View style={[styles.iconWrap, { backgroundColor: config.bgColor }]}>
-        <Ionicons name={config.icon} size={22} color={config.color} />
+        <Ionicons name={config.icon} size={20} color={config.color} />
       </View>
       <View style={styles.details}>
         <Text style={styles.description} numberOfLines={1}>{description}</Text>
@@ -72,7 +72,7 @@ export default function TransactionItem({ type, amount, currency, status, date, 
         <Text style={[styles.amount, { color: config.color }]}>
           {config.prefix}{symbol}{formattedAmount}{suffix}
         </Text>
-        <View style={[styles.statusBadge, { backgroundColor: statusInfo.color + '20' }]}>
+        <View style={[styles.statusBadge, { backgroundColor: statusInfo.color + '18' }]}>
           <View style={[styles.statusDot, { backgroundColor: statusInfo.color }]} />
           <Text style={[styles.statusText, { color: statusInfo.color }]}>{statusInfo.label}</Text>
         </View>
@@ -85,14 +85,14 @@ const styles = StyleSheet.create({
   container: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingVertical: Spacing.md,
+    paddingVertical: Spacing.lg,
     borderBottomWidth: 1,
-    borderBottomColor: Colors.border + '40',
+    borderBottomColor: Colors.border + '25',
   },
   iconWrap: {
-    width: 44,
-    height: 44,
-    borderRadius: BorderRadius.md,
+    width: 42,
+    height: 42,
+    borderRadius: 14,
     justifyContent: 'center',
     alignItems: 'center',
     marginRight: Spacing.md,
@@ -102,27 +102,30 @@ const styles = StyleSheet.create({
   },
   description: {
     fontSize: FontSize.md,
-    fontWeight: FontWeight.medium,
+    fontWeight: FontWeight.semibold,
     color: Colors.text,
-    marginBottom: 2,
+    marginBottom: 3,
+    letterSpacing: 0.1,
   },
   date: {
     fontSize: FontSize.xs,
     color: Colors.textMuted,
+    letterSpacing: 0.2,
   },
   right: {
     alignItems: 'flex-end',
   },
   amount: {
     fontSize: FontSize.md,
-    fontWeight: FontWeight.semibold,
-    marginBottom: 4,
+    fontWeight: FontWeight.bold,
+    marginBottom: 5,
+    letterSpacing: -0.3,
   },
   statusBadge: {
     flexDirection: 'row',
     alignItems: 'center',
     paddingHorizontal: Spacing.sm,
-    paddingVertical: 2,
+    paddingVertical: 3,
     borderRadius: BorderRadius.full,
   },
   statusDot: {
@@ -132,7 +135,9 @@ const styles = StyleSheet.create({
     marginRight: 4,
   },
   statusText: {
-    fontSize: FontSize.xs,
-    fontWeight: FontWeight.medium,
+    fontSize: 10,
+    fontWeight: FontWeight.semibold,
+    letterSpacing: 0.3,
+    textTransform: 'uppercase',
   },
 });

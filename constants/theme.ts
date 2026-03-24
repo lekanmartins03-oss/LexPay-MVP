@@ -45,6 +45,8 @@ export const Colors = {
   overlay: 'rgba(0, 0, 0, 0.6)',
   glass: 'rgba(255, 255, 255, 0.08)',
   glassLight: 'rgba(255, 255, 255, 0.12)',
+  glassStrong: 'rgba(255, 255, 255, 0.18)',
+  glassBorder: 'rgba(255, 255, 255, 0.15)',
 
   white: '#FFFFFF',
   black: '#000000',
@@ -55,11 +57,13 @@ export const Gradients = {
   primaryReverse: ['#7C3AED', '#4F46E5'] as const,
   accent: ['#06B6D4', '#4F46E5'] as const,
   hero: ['#4F46E5', '#7C3AED', '#A855F7'] as const,
+  headerGradient: ['#0D0B2E', '#1A1155', '#2D1B69'] as const,
   card: ['#1E1838', '#2A2347'] as const,
-  walletUsdt: ['#26A17B', '#1A8C6A'] as const,
-  walletNgn: ['#4F46E5', '#7C3AED'] as const,
+  walletUsdt: ['#1A6B54', '#26A17B', '#1A8C6A'] as const,
+  walletNgn: ['#3730A3', '#4F46E5', '#7C3AED'] as const,
   success: ['#10B981', '#059669'] as const,
   surface: ['#1A1432', '#0F0B1E'] as const,
+  rateCard: ['#1E1838', '#251F45'] as const,
 };
 
 export const Spacing = {
@@ -130,6 +134,13 @@ export const Shadows = {
     shadowOpacity: 0.4,
     shadowRadius: 20,
     elevation: 10,
+  },
+  glowPrimary: {
+    shadowColor: '#4F46E5',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.35,
+    shadowRadius: 16,
+    elevation: 8,
   },
 };
 
