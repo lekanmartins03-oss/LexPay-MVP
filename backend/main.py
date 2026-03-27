@@ -11,7 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 
 from database.connection import engine, Base
-from routes import auth, user, wallet, transactions
+from routes import auth, user, wallet, transactions, quote, offramp
 
 # ── Logging ──────────────────────────────────────────────────
 
@@ -72,6 +72,8 @@ app.include_router(auth.router)
 app.include_router(user.router)
 app.include_router(wallet.router)
 app.include_router(transactions.router)
+app.include_router(quote.router)
+app.include_router(offramp.router)
 
 
 # ── Health check ─────────────────────────────────────────────

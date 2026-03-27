@@ -12,6 +12,12 @@ class TransactionResponse(BaseModel):
     status: str
     description: str | None = None
     reference: str | None = None
+    tx_hash: str | None = None
+    asset: str | None = None
+    network: str | None = None
+    confirmations: int = 0
+    exchange_rate: float | None = None
+    slippage_paused: bool = False
     created_at: datetime
 
     model_config = {"from_attributes": True}
